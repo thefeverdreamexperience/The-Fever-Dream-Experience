@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fever Dream Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>The Fever Dream Experience</h1>
+            <nav>
+                <a href="#gallery">Gallery</a>
+                <a href="#shows">Shows</a>
+                <a href="#newsletter">Newsletter</a>
+                <a href="#submissions">Submissions</a>
+                <a href="#mission">Mission</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h2>A Glam, Genre-Bending Live Spectacle</h2>
+            <p>Experience a safe, expressive space for unconventional performers.</p>
+            <a href="#shows" class="btn">See Upcoming Shows</a>
+        </div>
+    </section>
+
+
+    <!-- Photo Gallery -->
+    <section id="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- JS dynamically populates gallery -->
+        </div>
+    </section>
+
+
+    <!-- Upcoming Shows -->
+    <section id="shows">
+        <h2>Upcoming Shows</h2>
+        <div class="show-list" id="show-list">
+            <!-- JS dynamically populates shows -->
+        </div>
+    </section>
+
+
+    <!-- Newsletter Signup -->
+    <section id="newsletter">
+        <h2>Subscribe to Our Newsletter</h2>
+        <form id="newsletter-form">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <p id="newsletter-message"></p>
+    </section>
+
+
+    <!-- Submission Forms -->
+    <section id="submissions">
+        <h2>Submissions</h2>
+        <div class="submission-forms">
+
+
+            <!-- Performer Submission -->
+            <form class="submission" id="performer-form">
+                <h3>Performer Submission</h3>
+                <input type="text" placeholder="Name" required>
+                <input type="text" placeholder="Stage Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Performance Type" required>
+                <textarea placeholder="Short Bio" required></textarea>
+                <button type="submit">Submit Performer</button>
+            </form>
+
+
+            <!-- Sponsor Submission -->
+            <form class="submission" id="sponsor-form">
+                <h3>Sponsor Submission</h3>
+                <input type="text" placeholder="Organization Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Sponsorship Interests" required></textarea>
+                <button type="submit">Submit Sponsor</button>
+            </form>
+
+
+            <!-- Vendor Submission -->
+            <form class="submission" id="vendor-form">
+                <h3>Vendor Submission</h3>
+                <input type="text" placeholder="Name" required>
+                <input type="text" placeholder="Type of Goods/Services" required>
+                <input type="email" placeholder="Email" required>
+                <button type="submit">Submit Vendor</button>
+            </form>
+
+
+        </div>
+        <p id="submission-message"></p>
+    </section>
+
+
+    <!-- Mission Statements -->
+    <section id="mission">
+        <h2>Our Mission</h2>
+        <p>The Fever Dream Experience celebrates diversity, artistic freedom, and emotional impact. We provide a glamorous, spooky, sensual space for unconventional performers and audiences to connect and create unforgettable live experiences.</p>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>Follow us on social media: 
+            <a href="#">Instagram</a> | 
+            <a href="#">Facebook</a> | 
+            <a href="#">TikTok</a>
+        </p>
+        <p>&copy; 2026 The Fever Dream Experience</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

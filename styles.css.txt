@@ -1,0 +1,167 @@
+﻿/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Global */
+body {
+    font-family: 'Arial', sans-serif;
+    background: #121212;
+    color: #fff;
+}
+
+
+a {
+    color: #ff99ff;
+    text-decoration: none;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Header */
+header {
+    background: #330033;
+    padding: 1rem 0;
+}
+
+
+header h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+
+nav {
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+
+nav a {
+    margin: 0 1rem;
+}
+
+
+/* Hero */
+#hero {
+    background: url('images/hero.jpg') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+#hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #ff33cc;
+    color: #fff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background: #ff66ff;
+}
+
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 2rem 0;
+}
+
+
+.gallery-item {
+    width: 100%;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+
+/* Shows */
+.show-list {
+    margin: 2rem 0;
+}
+
+
+.show {
+    background: #220022;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}
+
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+
+input, textarea, button {
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+}
+
+
+button {
+    background: #ff33cc;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover {
+    background: #ff66ff;
+}
+
+
+/* Mission */
+#mission {
+    background: #220022;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+    text-align: center;
+}
+
+
+/* Footer */
+footer {
+    background: #330033;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}

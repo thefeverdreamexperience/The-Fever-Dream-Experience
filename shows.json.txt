@@ -1,0 +1,14 @@
+﻿[
+    {
+        "title": "The Fever Dream Premiere",
+        "date": "June 4, 2026",
+        "venue": "The Glitter Lounge, NYC",
+        "description": "Featuring a curated lineup of drag, burlesque, and experimental performances."
+    },
+    {
+        "title": "Night of Wonders",
+        "date": "June 18, 2026",
+        "venue": "The Velvet Room, NYC",
+        "description": "A magical blend of music, theatrical performance, and interactive audience experiences."
+    }
+]

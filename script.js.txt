@@ -1,0 +1,139 @@
+﻿// Newsletter Form
+const newsletterForm = document.getElementById('newsletter-form');
+const newsletterMessage = document.getElementById('newsletter-message');
+
+
+newsletterForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    newsletterMessage.textContent = "Thank you for subscribing!";
+    newsletterForm.reset();
+});
+
+
+// Submission Forms
+const performerForm = document.getElementById('performer-form');
+const sponsorForm = document.getElementById('sponsor-form');
+const vendorForm = document.getElementById('vendor-form');
+const submissionMessage = document.getElementById('submission-message');
+
+
+function handleFormSubmit(formType) {
+    submissionMessage.textContent = `Thank you for submitting your ${formType}!`;
+}
+
+
+performerForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('performer submission');
+    performerForm.reset();
+});
+sponsorForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('sponsor submission');
+    sponsorForm.reset();
+});
+vendorForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('vendor submission');
+    vendorForm.reset();
+});
+
+
+// Gallery Lightbox (simple)
+const galleryItems = document.querySelectorAll('.gallery-item');
+galleryItems.forEach(item => {
+    item.addEventListener('click', () => {
+        const imgWindow = window.open(item.src);
+        imgWindow.focus();
+    });
+});
+
+
+// Dynamic Shows Loader
+const showList = document.getElementById('show-list');
+
+
+fetch('shows.json')
+    .then(response => response.json())
+    .then(shows => {
+        shows.forEach(show => {
+            const showDiv = document.createElement('div');
+            showDiv.classList.add('show');
+            showDiv.innerHTML = `
+                <h3>${show.date} - ${show.title}</h3>
+                <p>Venue: ${show.venue}</p>
+                <p>${show.description}</p>
+            `;
+            showList.appendChild(showDiv);
+        });
+    })
+    .catch(err => {
+        showList.innerHTML = "<p>Unable to load shows at this time.</p>";
+        console.error("Error loading shows.json:", err);
+    });
+
+
+// Dynamic Gallery Loader
+const galleryGrid = document.getElementById('gallery-grid');
+
+
+fetch('gallery.json')
+    .then(response => response.json())
+    .then(images => {
+        images.forEach(img => {
+            const imageEl = document.createElement('img');
+            imageEl.src = img.src;
+            imageEl.alt = img.alt;
+            imageEl.classList.add('gallery-item');
+            imageEl.addEventListener('click', () => {
+                const imgWindow = window.open(img.src);
+                imgWindow.focus();
+            });
+            galleryGrid.appendChild(imageEl);
+        });
+    })
+    .catch(err => {
+        galleryGrid.innerHTML = "<p>Unable to load gallery at this time.</p>";
+        console.error("Error loading gallery.json:", err);
+    });
+
+
+// Newsletter Form
+const newsletterForm = document.getElementById('newsletter-form');
+const newsletterMessage = document.getElementById('newsletter-message');
+
+
+newsletterForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    newsletterMessage.textContent = "Thank you for subscribing!";
+    newsletterForm.reset();
+});
+
+
+// Submission Forms
+const performerForm = document.getElementById('performer-form');
+const sponsorForm = document.getElementById('sponsor-form');
+const vendorForm = document.getElementById('vendor-form');
+const submissionMessage = document.getElementById('submission-message');
+
+
+function handleFormSubmit(formType) {
+    submissionMessage.textContent = `Thank you for submitting your ${formType}!`;
+}
+
+
+performerForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('performer submission');
+    performerForm.reset();
+});
+sponsorForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('sponsor submission');
+    sponsorForm.reset();
+});
+vendorForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    handleFormSubmit('vendor submission');
+    vendorForm.reset();
+});
